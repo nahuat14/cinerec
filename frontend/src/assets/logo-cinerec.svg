@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="60" viewBox="0 0 240 60" fill="none">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="240" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fbbf24" />
+      <stop offset="1" stop-color="#f59e0b" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="10" width="40" height="40" rx="10" fill="#be123c" />
+  <path d="M17 20v20l16-10-16-10Z" fill="#fde68a" />
+  <text x="56" y="40" font-family="Arial Black, Arial, sans-serif" font-size="28" font-weight="900" fill="url(#gold)" letter-spacing="2">CINEREC</text>
+</svg>

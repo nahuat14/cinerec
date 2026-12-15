@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9f1239" />
+      <stop offset="0.6" stop-color="#b45309" />
+      <stop offset="1" stop-color="#020617" />
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.38" r="0.55">
+      <stop offset="0" stop-color="#fde68a" stop-opacity="0.6" />
+      <stop offset="1" stop-color="#fde68a" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#bg)" />
+  <rect width="600" height="900" fill="url(#glow)" />
+  <path d="M300 190c55 50 85 105 85 170 0 60-38 105-85 105s-85-45-85-105c0-65 30-120 85-170Z" fill="#fff7ed" fill-opacity="0.85" />
+  <path d="M300 255c30 35 45 70 45 112 0 38-20 65-45 65s-45-27-45-65c0-42 15-77 45-112Z" fill="#f59e0b" />
+  <text x="300" y="640" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="56" font-weight="900" fill="#fff7ed">CORAZÓN</text>
+  <text x="300" y="705" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="56" font-weight="900" fill="#fff7ed">DE HENEQUÉN</text>
+  <text x="300" y="790" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#fde68a" letter-spacing="6">DRAMA ROMÁNTICO</text>
+</svg>
