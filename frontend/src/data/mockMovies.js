@@ -1,4 +1,4 @@
-import ecosDelMayab from '../assets/posters/ecos-del-mayab.svg'
+import eraDeHieloMundoDeLava from '../assets/posters/la-era-de-hielo-mundo-de-lava.svg'
 import corazonDeHenequen from '../assets/posters/corazon-de-henequen.svg'
 import laCuevaSumergida from '../assets/posters/la-cueva-sumergida.svg'
 import risaDeBarrio from '../assets/posters/risa-de-barrio.svg'
@@ -6,19 +6,19 @@ import risaDeBarrio from '../assets/posters/risa-de-barrio.svg'
 export const mockMovies = [
   {
     id: 1,
-    slug: 'ecos-del-mayab',
-    title: 'Ecos del Mayab',
-    tagline: 'El pasado no duerme bajo la selva.',
-    genre: ['Ciencia ficción', 'Suspenso'],
-    duration: 118,
-    rating: 'B',
-    poster: ecosDelMayab,
-    backdropColor: 'from-crimson-900 via-slate-900 to-slate-950',
+    slug: 'la-era-de-hielo-mundo-de-lava',
+    title: 'La Era de Hielo: Mundo de Lava',
+    tagline: 'El frío y el fuego chocan en una aventura prehistórica.',
+    genre: ['Animación', 'Aventura', 'Familiar'],
+    duration: 98,
+    rating: 'AA',
+    poster: eraDeHieloMundoDeLava,
+    backdropColor: 'from-orange-700 via-slate-900 to-slate-950',
     synopsis:
-      'Una arqueóloga yucateca descubre una señal imposible en las ruinas de una zona prohibida. Al seguirla, despierta un sistema ancestral que conecta el pasado maya con una amenaza venida de las estrellas.',
-    director: 'Valeria Canché',
-    cast: ['Ana Pool', 'Diego Uc', 'Marisol Pech'],
-    releaseDate: '2026-11-20',
+      'Cuando una erupción volcánica amenaza con derretir su mundo helado, la manada más querida del cine emprende una carrera contra el tiempo para encontrar un nuevo hogar y salvar a quienes más quiere.',
+    director: 'Sofía Dzul',
+    cast: ['Mateo Chi', 'Lucía Balam', 'Don Eulogio Noh'],
+    releaseDate: '2027-01-28',
     formats: ['2D', '3D'],
     featured: true,
     schedules: [

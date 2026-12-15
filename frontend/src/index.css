@@ -45,3 +45,44 @@
     text-wrap: balance;
   }
 }
+
+@keyframes fadeUpCinema {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes trailerRevealCinema {
+  from {
+    opacity: 0;
+    transform: translateY(24px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@layer utilities {
+  .animate-fade-up-cinema {
+    animation: fadeUpCinema 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  .animate-trailer-cinema {
+    animation: trailerRevealCinema 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up-cinema,
+  .animate-trailer-cinema {
+    animation: none !important;
+    opacity: 1;
+    transform: none;
+  }
+}
