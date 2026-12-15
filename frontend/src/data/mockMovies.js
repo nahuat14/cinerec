@@ -266,10 +266,87 @@ export const mockMovies = movieCatalog.map((movie) => ({
 }))
 
 export const dulceriaCombo = [
-  { id: 1, name: 'Palomitas Grandes', price: 55, tag: 'Clásico' },
-  { id: 2, name: 'Combo Pareja', price: 120, tag: '2 refrescos + palomitas' },
-  { id: 3, name: 'Nachos con Queso', price: 65, tag: 'Recién preparados' },
-  { id: 4, name: 'Marquesita Yucateca', price: 45, tag: 'Especialidad local' },
+  {
+    id: 1,
+    name: 'Combo Pareja',
+    description: 'Combo Pareja con palomitas grandes y 2 refrescos por $145',
+    summary: 'Palomitas grandes + 2 refrescos grandes.',
+    price: 145,
+    savings: 'Ahorra $25',
+    badge: 'AHORRA $25',
+    includes: ['Palomitas grandes', '2 refrescos grandes'],
+    image: '/dulceria/combo-pareja.png',
+    gradient: 'from-amber-500 via-orange-500 to-orange-700',
+  },
+  {
+    id: 2,
+    name: 'Combo Nachos',
+    description:
+      'Combo Nachos con queso cheddar, jalapeños y refresco grande por $115',
+    summary: 'Nachos con queso cheddar y jalapeños + refresco grande.',
+    price: 115,
+    savings: 'Ahorra $15',
+    badge: 'AHORRA $15',
+    includes: ['Nachos con queso cheddar y jalapeños', 'Refresco grande'],
+    image: '/dulceria/combo-nachos.png',
+    gradient: 'from-red-600 via-crimson-700 to-crimson-900',
+  },
+  {
+    id: 3,
+    name: 'Combo Amigos',
+    description:
+      'Combo Amigos con 2 palomitas grandes, 3 refrescos y hot dog o nachos por $230',
+    summary: '2 palomitas grandes + 3 refrescos + 1 hot dog o nachos.',
+    price: 230,
+    savings: 'Ahorra $40',
+    badge: 'AHORRA $40',
+    includes: [
+      '2 palomitas grandes',
+      '3 refrescos grandes',
+      '1 hot dog o nachos a elección',
+    ],
+    image: '/dulceria/combo-amigos.png',
+    gradient: 'from-cyan-500 via-sky-600 to-indigo-700',
+  },
+  {
+    id: 4,
+    name: 'Combo Individual',
+    description:
+      'Combo Individual con palomitas medianas y refresco mediano por $95',
+    summary: 'Palomitas medianas + refresco mediano.',
+    price: 95,
+    savings: 'Ahorra $10',
+    badge: 'AHORRA $10',
+    includes: ['Palomitas medianas', 'Refresco mediano'],
+    image: '/dulceria/combo-individual.png',
+    gradient: 'from-emerald-500 via-green-600 to-emerald-800',
+  },
+  {
+    id: 5,
+    name: 'Combo Dulce & Icee',
+    description:
+      'Combo Dulce & Icee con palomitas acarameladas y bebida congelada Icee por $110',
+    summary: 'Palomitas acarameladas + bebida congelada Icee.',
+    price: 110,
+    savings: 'Ahorra $15',
+    badge: 'AHORRA $15',
+    includes: ['Palomitas acarameladas', 'Bebida congelada Icee'],
+    image: '/dulceria/combo-dulce-icee.png',
+    gradient: 'from-fuchsia-600 via-purple-600 to-violet-800',
+  },
+  {
+    id: 6,
+    name: 'Marquesita Especial Cinerec',
+    description:
+      'Marquesita Especial Cinerec crujiente con queso de bola y Nutella por $55',
+    summary: 'Marquesita crujiente con queso de bola y Nutella.',
+    price: 55,
+    savings: 'Especialidad local',
+    badge: 'ESPECIALIDAD LOCAL',
+    includes: ['Marquesita crujiente', 'Queso de bola', 'Nutella'],
+    image: '/dulceria/marquesita-especial-cinerec.png',
+    gradient: 'from-yellow-500 via-amber-700 to-stone-800',
+  },
 ]
 
 export function getMovieById(movieId) {
