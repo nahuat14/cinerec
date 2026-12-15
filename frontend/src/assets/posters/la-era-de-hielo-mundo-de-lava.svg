@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#082f49" />
+      <stop offset="0.45" stop-color="#0f172a" />
+      <stop offset="1" stop-color="#1c0a06" />
+    </linearGradient>
+    <radialGradient id="lava" cx="0.5" cy="1" r="0.75">
+      <stop offset="0" stop-color="#f97316" stop-opacity="0.95" />
+      <stop offset="0.45" stop-color="#dc2626" stop-opacity="0.55" />
+      <stop offset="1" stop-color="#7f1d1d" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="ice" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e0f2fe" />
+      <stop offset="0.5" stop-color="#7dd3fc" />
+      <stop offset="1" stop-color="#0369a1" />
+    </linearGradient>
+    <linearGradient id="lavaFlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7c2d12" />
+      <stop offset="0.5" stop-color="#fb923c" />
+      <stop offset="1" stop-color="#7c2d12" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#bg)" />
+  <circle cx="300" cy="260" r="150" fill="#0ea5e9" fill-opacity="0.12" />
+  <path d="M0 520 120 330 210 430 330 250 460 420 600 300 600 600 0 600Z" fill="url(#ice)" fill-opacity="0.7" />
+  <path d="M330 250 390 350 340 360 300 430 260 420 210 430Z" fill="#f8fafc" fill-opacity="0.55" />
+  <path d="M0 620 90 520 180 570 300 470 420 560 520 500 600 560 600 900 0 900Z" fill="#0f172a" />
+  <rect y="560" width="600" height="340" fill="url(#lava)" />
+  <path d="M0 690 C120 650 190 730 300 690 C410 650 480 730 600 680 L600 740 C480 790 410 710 300 750 C190 790 120 710 0 750Z" fill="url(#lavaFlow)" fill-opacity="0.85" />
+  <path d="M70 610 130 560 190 610 150 640 110 620Z" fill="#38bdf8" fill-opacity="0.7" />
+  <text x="300" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#bae6fd" letter-spacing="8">LA ERA DE HIELO</text>
+  <text x="300" y="205" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="42" font-weight="900" fill="#fef3c7">MUNDO DE LAVA</text>
+  <text x="300" y="845" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#fdba74" letter-spacing="6">ESTRENO 28 DE ENERO</text>
+</svg>
