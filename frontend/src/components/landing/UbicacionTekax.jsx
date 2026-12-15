@@ -1,86 +1,118 @@
-import { Clock, ExternalLink, MapPin, Phone } from 'lucide-react'
+import {
+  Clock,
+  ExternalLink,
+  MapPin,
+  MessageCircle,
+  Share2,
+} from 'lucide-react'
 
-const mapsUrl =
-  'https://www.google.com/maps/search/?api=1&query=Tekax%2C%20Yucat%C3%A1n'
+const mapsUrl = 'https://maps.app.goo.gl/pwFbivX1v66FnFTx6'
+const facebookUrl =
+  'https://www.facebook.com/CineRec-Tekax-153284821774867/'
+const mapEmbedUrl =
+  'https://maps.google.com/maps?q=CineRec%20Calle%2048%20175%20B%20Centro%2097970%20Tekax%20Yucatan&t=&z=16&ie=UTF8&iwloc=&output=embed'
 
 function UbicacionTekax() {
   return (
     <section id="ubicacion" className="scroll-mt-20 py-20">
-      <div className="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-2 lg:items-center lg:px-8">
+      <div className="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[0.9fr_1.1fr] lg:items-center lg:gap-14 lg:px-8">
         <div>
-          <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-gold-400">
+          <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-crimson-400">
             <MapPin size={16} />
             Ubicación
           </p>
           <h2 className="mt-3 text-3xl font-black tracking-tight text-white sm:text-4xl">
             Visítanos en el centro de Tekax
           </h2>
-          <p className="mt-4 max-w-lg text-sm leading-relaxed text-slate-400">
-            Estamos a unos pasos del parque principal. Ven a disfrutar una
-            función con toda la familia en un espacio cómodo y fresco.
+          <p className="mt-4 max-w-lg text-sm leading-relaxed text-slate-400 sm:text-base">
+            CineRec Tekax te espera en el corazón del municipio. Consulta la
+            cartelera y disfruta tu función en un espacio cómodo para toda la
+            familia.
           </p>
 
           <ul className="mt-8 space-y-5">
             <li className="flex items-start gap-4">
-              <span className="rounded-xl bg-crimson-600/20 p-3 text-crimson-400">
+              <span className="rounded-xl border border-white/10 bg-white/[0.04] p-3 text-crimson-400">
                 <MapPin size={20} />
               </span>
               <div>
-                <p className="text-sm font-semibold text-white">Dirección</p>
-                <p className="mt-0.5 text-sm text-slate-400">
-                  Calle 50 #201, Centro, Tekax, Yucatán, C.P. 97980
+                <p className="text-sm font-semibold text-white">
+                  CineRec Tekax
+                </p>
+                <p className="mt-0.5 text-sm leading-relaxed text-slate-400">
+                  Calle 48 #175 B, Centro, C.P. 97970, Tekax, Yucatán.
                 </p>
               </div>
             </li>
             <li className="flex items-start gap-4">
-              <span className="rounded-xl bg-crimson-600/20 p-3 text-crimson-400">
+              <span className="rounded-xl border border-white/10 bg-white/[0.04] p-3 text-crimson-400">
                 <Clock size={20} />
               </span>
               <div>
                 <p className="text-sm font-semibold text-white">Horarios</p>
-                <p className="mt-0.5 text-sm text-slate-400">
-                  Lunes a domingo · 12:00 a 23:30 h
+                <p className="mt-0.5 text-sm leading-relaxed text-slate-400">
+                  Lunes a domingo · 14:00 a 23:00 h
+                  <span className="block text-xs text-slate-500">
+                    Funciones según cartelera.
+                  </span>
                 </p>
               </div>
             </li>
             <li className="flex items-start gap-4">
-              <span className="rounded-xl bg-crimson-600/20 p-3 text-crimson-400">
-                <Phone size={20} />
+              <span className="rounded-xl border border-white/10 bg-white/[0.04] p-3 text-crimson-400">
+                <MessageCircle size={20} />
               </span>
               <div>
-                <p className="text-sm font-semibold text-white">Teléfono</p>
-                <p className="mt-0.5 text-sm text-slate-400">(997) 123 4567</p>
+                <p className="text-sm font-semibold text-white">Atención</p>
+                <p className="mt-0.5 text-sm leading-relaxed text-slate-400">
+                  Taquilla en sucursal o mensajes directos a través de nuestra
+                  página de Facebook.
+                </p>
+                <a
+                  href={facebookUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-1.5 inline-flex items-center gap-1.5 text-sm font-semibold text-sky-300 transition hover:text-sky-200"
+                >
+                  <Share2 size={14} />
+                  Escríbenos por Facebook
+                </a>
               </div>
             </li>
           </ul>
 
-          <a
-            href={mapsUrl}
-            target="_blank"
-            rel="noreferrer"
-            className="mt-8 inline-flex items-center gap-2 rounded-full border border-gold-400/60 px-5 py-2.5 text-sm font-semibold text-gold-300 transition hover:border-gold-300 hover:bg-gold-400/10"
-          >
-            <ExternalLink size={16} />
-            Cómo llegar
-          </a>
+          <div className="mt-8 flex flex-wrap items-center gap-3">
+            <a
+              href={mapsUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 rounded-full bg-crimson-600 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-crimson-900/40 transition hover:bg-crimson-500"
+            >
+              <ExternalLink size={16} />
+              Cómo llegar
+            </a>
+            <a
+              href={facebookUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook oficial de CineRec Tekax"
+              className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.04] px-5 py-2.5 text-sm font-semibold text-slate-200 transition hover:border-white/30 hover:bg-white/10"
+            >
+              <Share2 size={16} />
+              Facebook oficial
+            </a>
+          </div>
         </div>
 
-        <div className="relative overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-br from-slate-900 via-slate-900 to-crimson-900/40 p-2 shadow-2xl shadow-black/50">
-          <div className="relative flex min-h-[320px] flex-col items-center justify-center rounded-2xl border border-white/5 bg-[linear-gradient(rgba(255,255,255,0.04)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.04)_1px,transparent_1px)] bg-[size:36px_36px] p-8 text-center">
-            <span className="absolute inset-0 bg-[radial-gradient(circle_at_50%_45%,rgba(251,191,36,0.16),transparent_55%)]" />
-            <span className="relative flex h-16 w-16 items-center justify-center rounded-full bg-crimson-600 text-white shadow-xl shadow-crimson-900/60">
-              <MapPin size={30} />
-            </span>
-            <p className="relative mt-5 text-lg font-bold text-white">
-              Cinerec Tekax
-            </p>
-            <p className="relative mt-1 text-sm text-slate-400">
-              20.2012° N, 89.2853° O
-            </p>
-            <span className="relative mt-5 rounded-full border border-white/10 bg-slate-950/60 px-4 py-1.5 text-xs text-slate-400">
-              Espacio reservado para el mapa interactivo
-            </span>
-          </div>
+        <div className="relative min-h-[340px] w-full overflow-hidden rounded-2xl border border-slate-800 shadow-2xl">
+          <iframe
+            title="Ubicación de CineRec Tekax en Google Maps"
+            src={mapEmbedUrl}
+            loading="lazy"
+            allowFullScreen
+            referrerPolicy="no-referrer-when-downgrade"
+            className="absolute inset-0 h-full w-full border-0 contrast-95"
+          />
         </div>
       </div>
     </section>
